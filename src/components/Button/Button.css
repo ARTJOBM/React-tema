@@ -1,0 +1,18 @@
+.button-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 70px;
+}
+
+.button-wrapper button {
+  background-color: #2c363f; /* основной цвет кнопки (синий) */
+  color: #ffffff;            /* цвет текста */
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
