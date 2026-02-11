@@ -3,29 +3,25 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  height: 70px;
-
+  height: 100px;
   display: flex;
   align-items: center;
-
   background-color: #fff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   z-index: 1000;
 }
 
-/* ===== ЛОГО ===== */
 .logo {
-  width: 50px;
-  margin-left: 60px;
+  margin-left: 50px;
+  width: 70px;
   background: yellow;
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: bold;
-  font-size: 15px;
+  font-size: 20px;
 }
 
-/* ===== НАВИГАЦИЯ ===== */
 nav {
   position: absolute;
   left: 50%;
@@ -35,7 +31,6 @@ nav {
 nav ul {
   display: flex;
   gap: 80px;
-
   list-style: none;
   margin: 0;
   padding: 0;
@@ -44,4 +39,45 @@ nav ul {
 nav li {
   cursor: pointer;
   font-weight: 500;
+}
+
+.header-right {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+
+.register-btn {
+  padding: 6px 14px;
+  background: #0077ff;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.register-btn:hover {
+  background: transparent;
+  color: #0077ff;
+  border: 1px solid #0077ff;
+}
+
+.theme-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  padding: 4px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.2s ease;
+}
+
+.theme-btn:hover {
+  opacity: 1;
 }

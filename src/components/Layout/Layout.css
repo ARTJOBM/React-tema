@@ -1,0 +1,13 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+main.container {
+  flex: 1;
+  padding-top: 150px;
+  padding-left: 50px;
+}

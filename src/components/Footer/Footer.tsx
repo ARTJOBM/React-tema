@@ -1,10 +1,8 @@
 import './Footer.css'
-
 export default function Footer() {
-  const year = new Date().getFullYear()
   return (
     <footer className="site-footer">
-      <p>© {year} Портфолио веб‑разработчика</p>
+      © 2026 Портфолио веб‑разработчика
     </footer>
-  )
+  );
 }
